@@ -75,4 +75,26 @@ resource "aws_route_table_association" "private_assoction" {
 resource "aws_route_table" "my_private_assoction" {
   vpc_id = aws_vpc.my_vpc.id
 }
+variable "my_vpc" {
+  description = "springboot-vpc"
+  type        = string
+}
+
+variable "my_cidr" {
+  type = string
+}
+variable "azs" {
+  type = list(string)
+}
+
+variable "my_subnet_cidr" {
+  type = list(string)
+}
+
+variable "my_subnet_cidr_private" {
+  type = list(string)
+}
+variable "my_igw" {
+  type = string
+}
 
